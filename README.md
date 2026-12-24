@@ -1,16 +1,29 @@
-## Hi there 👋
+# 🧪 Dev Intelli Lab
 
-<!--
-**Ali-xcode/Ali-xcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Engineering Software. Building Intelligence.
 
-Here are some ideas to get you started:
+Welcome to **Dev Intelli Lab** — a space for experimenting, engineering, and building software and intelligent systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Areas of Exploration
+
+- **Software Engineering:** Backend development, system design, APIs, and scalable architectures.
+- **AI Engineering:** LLMs, AI agents, RAG, and intelligent applications.
+- **Machine Learning:** Predictive modeling, deep learning, and data-driven solutions.
+- **SaaS Development:** Cloud-based applications, integrations, and multi-tenant systems.
+- **Data Engineering:** Data pipelines, automation, and MLOps.
+
+### ⚙️ What You'll Find Here
+
+- Experimental projects and prototypes.
+- Software engineering implementations.
+- AI-powered applications and intelligent systems.
+- Technical explorations and proof of concepts.
+- Ideas developed into working solutions.
+
+### 💡 Philosophy
+
+Build to understand. Experiment to improve. Engineer to solve real problems.
+
+---
+
+*Dev Intelli Lab — Where Software Meets Intelligence.*
